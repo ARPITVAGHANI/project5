@@ -1,5 +1,5 @@
 num= int(input("enter a number"))
 if a%2==0:
-    print("even number ")
+    print("it is not even number ")
 else:
-     print("odd number")
+     print("it is not odd number")
